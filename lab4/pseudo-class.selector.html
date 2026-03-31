@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo-Class Selectors</title>
+    <style>
+
+        /* Hover */
+        a:hover {
+            color: red;
+        }
+
+        /* Visited */
+        a:visited {
+            color: green;
+        }
+
+        /* First child */
+        p:first-child {
+            color: blue;
+        }
+
+        /* nth-child */
+        li:nth-child(2) {
+            color: purple;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Pseudo-Class Examples</h2>
+
+    <a href="https://www.google.com">Hover and Visit Me</a>
+
+    <div>
+        <p>This is first child paragraph.</p>
+        <p>This is second paragraph.</p>
+    </div>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2 (nth-child)</li>
+        <li>Item 3</li>
+    </ul>
+
+</body>
+</html>

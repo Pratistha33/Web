@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"  content="device-width, initiaL-scale=1.0">
+        
+        <title>Registration page</title>
+    </head>
+    <body> 
+        <form action="#" method="post" enctype="multipart/form.data">
+        <h1>Register</h1>
+        <fieldset>
+        <legend>Personal Information</legend>
+        <label for="Name">Full Name</label>
+        <input type="text" id="Name" name="Name" placeholder="Enter Your Full Name"><br>
+
+        <label for="Email">EMAIL:</label>
+        <input type="Email" id="Email" name="Email" placeholder="Enter Your Email"><br>
+
+        <label for="Phone no">Phone Number</label>
+        <input type="tel" id="Phone no" name="Phone no"><br>
+
+        <label for="Gender">Gender:</label>
+        <br>
+        <input type="radio" name="Gender" id="Male">
+        <label for="Male">Male:</label><br>
+        <input type="radio" name="Gender" id="Female">
+        <label for="Female">Female:</label><br>
+        <input type="radio" name="Gender" id="Others">
+        <label for="Others">Others:</label>
+        <br> <br>
+
+        <!--dropdown-->
+        <label for="Country">Country:</label>
+        <select id="Country" name="Country"> 
+            <option value="Nepal" selected>Nepal</option>
+            <option value="India">India</option>
+            <option value="UK">UK</option>
+            <option value="Canada">Canada</option>
+            <option value="Australia">Australia</option>
+        </select><br><br>
+        </fieldset>
+
+        <!--checkbox-->
+        <fieldset>
+            <legend>Prefrences:</legend>
+        <label for="Favourite Games">Favourite Games:</label>
+        <input type="checkbox" name="Favourite Games" id="Football">
+        <label for="Football">Football</label>
+        <input type="checkbox" name="Favourite Games" id="Cricket">
+        <label for="Cricket">Cricket</label>
+        <input type="checkbox" name="Favourite Game" id="Basketball">
+        <label for="Basketball">Basketball</label>
+        <input type="checkbox" name="Favourite Games" id="Tennis">
+        <label for="Tennis">Tennis</label>
+        <input type="checkbox" name="Favourite Games" id="Badminton">
+        <label for="Badminton">Badminton</label><br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Uploads:</legend>
+            <label for="profilepicture">Upload your image</label>
+            <input type="file" id="profilepicture" accept="image/png, image/jpeg" /> <br>
+            <input type="file" id="certificate" name="certificate" multiple>
+        </fieldset>
+<br>
+        
+        <input type="Submit" value="register">
+
+     </form>   
+    </body>
+</html>

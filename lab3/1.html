@@ -1,0 +1,64 @@
+ <!--create a registration form using all  availabe form elements-->
+ 
+ <!DOCTYPE html>
+ <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="device-width, initial-scale=1.0">
+        <title>FORM</title>
+    </head>
+<body>
+    <h1>Registration Form</h1>
+    <fieldset>
+    <legend>Personal information</legend>
+    <label for="name">FullName:</label>
+    <input type="name" id="name" name="name">
+
+    <label for="address">Address:</label>
+    <input type="address" id="address" name="address">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+
+    <label for="phone no">Phone number:</label>
+    <input type="tel" id="phone no" name="phone no"><br>
+
+    <label for="gender">Gender:</label><br>
+    <input type="radio" id="Male" name="gender">
+    <label for="Male">Male</label><br>
+    <input type="radio" id="Female" name="gender">
+    <label for="female">Female</label><br>
+    <input type="radio" id="Other" name="gender">
+    <label for="other">Other</label><br>
+    
+
+ 
+<label for="country">Country</label>
+<select id="country" name="country">
+<option value="Nepal" selected>Nepal</option>
+<option value="India">India</option>
+<option value="UK">UK</option>
+</select>
+</fieldset>
+
+<fieldset>
+     <legend>Personal Preferences:</legend>
+<label for="Favourite Games">Favourite Games</label><br>
+<input type="checkbox" id="FOOTBALL" name="Favourite Games">
+<label for="FOOTBALL">FOOTBALL</label>
+<input type="checkbox" id="Table Tennis" name="Favourite Games">
+<label for="Table Tennis">Table Tennis</label>
+</fieldset>
+
+<fieldset>
+<legend>Uploads:</legend>
+<label for="profilepicture">Upload your image</label>
+<input type="file" id="profilepicture" accept="image/png,image/jpeg"> <br> 
+<label for="certificate">Upload your certificate</label>
+<input type="file" id="certificate" name="certificate" multiple>
+</fieldset>
+<br>
+<input type="submit" value="register">
+
+</body>
+ </html>

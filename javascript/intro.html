@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // this is inline comment
+
+        /* this is
+          multiline 
+          comment 
+          */
+
+          //let ,var ,const
+          let a=10;
+          console.log(a);
+          //
+          let age=16;
+          if(age<18){
+            console.log("You can't vote.");
+          } else {
+            ("You can Vote");
+          }
+
+          let day=1;
+          switch(day)
+          {
+            case 1:
+                console.log("Sunday");
+                break;
+            case 2:
+                console.log("Monday");
+                break;
+            Default :
+            cinsole.log("....") ;      
+          }
+
+          //loop
+
+      for( let i=1;i<=10;i++)
+      {
+        console.log("bye");
+      }
+      //Loop
+      //Table of 11
+      let num=11;
+      for(let i=1;i<=10;i++)
+    {
+        //console.log(num+"X"+i+"="+num*i);
+        console.log(`${num} X ${i}=$(num*i)`);
+    }
+    //for each loop
+    let ages=[18,19,20,21];
+    console.log(typeof ages);
+
+    for (let i=0;i<ages.length; i++)
+    {
+        console.log( ages[i]);
+    }
+
+    ages.forEach( function(age,index)
+{
+console.log(`At index ${index}the age is ${age}.`); //backtick=`
+});
+
+//while loop
+let j=0;
+while(j<10){
+    j++
+    console.log(j);
+}
+
+do{
+    console.log(j);
+    j--;
+} while (j<5);
+    
+        
+    </script>
+</body>
+</html>

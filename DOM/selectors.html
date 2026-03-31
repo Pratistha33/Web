@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Selectory</title>
+</head>
+<body>
+    <!--1.get element by id-->
+    <p id="welcome">Welcome to</p>
+    <div class="cls"></div>
+    <script>
+        window.onload=function(){ //loads after.
+            
+    
+        let welcome=document.getElementById("welcome");
+        console.log(welcome.innerText+ " HDC");
+
+        welcome.innerText=welcome.innerText+ " HDC ";
+        welcome.innerHTML="<h1>"+welcome.innerText+"HDC.<h1>"; //innner text would treat html element as text so write innerHTML
+        //2.get element by tag name
+        let divs=document.GetelementById("div");
+        div[0].innerText="This is first div";
+        divs[1].innerText="This is second div";
+        
+        //3.get element by class name
+        let cls=document.getElementsByClassName("cls");
+        clas[0].innerText="This div is modified by class name"
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="hello">Click</button>
+    <p id="one">Some Text</p>
+    <script>
+        let btn=document.getElementById("hello");
+        let one=document.getElementById("one");
+
+        one.addEventListener("mouseenter",function(){
+            console.log("user entered the paragraph")
+        })
+
+        one.addEventListener("mouseleave",function(){
+            console.log("user has exicted the paragraph")
+        })
+    </script>
+    
+</body>
+</html>

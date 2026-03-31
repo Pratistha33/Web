@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Combinator Selectors</title>
+
+    <style>
+        /* Descendant selector */
+        div p {
+            color: brown;
+        }
+
+        /* Child selector */
+        div > h2 {
+            color: blue;
+        }
+
+        /* Adjacent sibling selector */
+        h3 + p {
+            color: green;
+        }
+
+        /* General sibling selector */
+        h4 ~ p {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Child Selector Example</h2>
+
+    <div>
+        <p>This paragraph is inside div (Descendant).</p>
+        <p>This paragraph is inside div (Descendant).</p>
+
+        <div>
+            <p>This paragraph is inside another div (Descendant).</p>
+        </div>
+    </div>
+
+    <h3>Adjacent Sibling Example</h3>
+    <p>This paragraph comes immediately after h3.</p>
+
+    <h4>General Sibling Example</h4>
+    <p>This paragraph is a sibling of h4.</p>
+    <p>This paragraph is also a sibling of h4.</p>
+
+</body>
+</html>

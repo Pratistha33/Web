@@ -1,0 +1,34 @@
+/* selector */
+p{
+    color:blueviolet
+}
+
+/* class selector */
+.highlight{
+    background-color: yellow;
+}
+
+/*combinator*/
+div p{
+    font-size: 30px;
+}
+
+/* pseudo-class */
+a:hover{
+    color: red;
+}
+
+/*pseudo-element*/
+p::first-letter{
+    font-size:  30px;
+}
+
+/* attribute selector */
+input[type="text"]{
+    border: 2px solid black;
+}
+
+/*background*/
+.container{
+    background-color: lightgray;
+}

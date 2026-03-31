@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo-Element Selectors</title>
+    <style>
+
+        /* First letter */
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        /* First line */
+        p::first-line {
+            color: blue;
+        }
+
+        /* Before element */
+        h2::before {
+            content: "★ ";
+            color: gold;
+        }
+
+        /* After element */
+        h2::after {
+            content: " ★";
+            color: gold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Pseudo-Element Example</h2>
+
+    <p>
+        This is a paragraph to demonstrate pseudo-elements.
+        The first letter will be larger and styled differently.
+    </p>
+
+</body>
+</html>

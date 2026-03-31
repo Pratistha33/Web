@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         let student={
+             name: "Ram", 
+             address:"brt",
+             lastname:"Thapa",
+             fullname:function(){   //unnamed function
+                 console.log(`${this.name} ${this.lastname}`);
+             },
+              fullName: () => `${this.name} ${this.lastname}`,  //named function
+         };
+
+         
+        class Person{
+            address='Biratnagar';
+            constructor(fn,ln){
+                this.n=fn;
+                this.lastn=ln;
+            }
+            #fullname()   //hash for private 
+            {
+                return `${this.n} ${this.lastn}`;
+            }
+            hello()
+            {
+               console.log("hello "+ this.#fullname());
+            }
+        
+        }
+        let p3= new Person("Sita","Thapa");
+        p3.hello();
+    </script>
+</body>
+</html>

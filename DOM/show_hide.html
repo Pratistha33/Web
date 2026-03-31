@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height:100px;
+            width:100px;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <button>ON</button>
+    <button>OFF</button>
+    <button>Toggle</button> <br>
+    <div></div>
+    <script>
+        let btns=document.getElementByTagName("button");
+        let div=document.getElenentByTagName("div")[0];
+        btns[0].style.display="none";
+        btns[1].addEventListener("click",function(){
+        div.style.backgroundcolor="black";
+        btns[0].style.display="block";
+        btns[1].style.display="none";    
+        });
+    btns[1].addEventListener("click", function(){
+      div.style.backgroundcolor="yellow";
+      btns[0].style.display="none";
+      btns[1].style.display="block";  
+    });
+
+</script>
+</body>
+</html>
