@@ -1,1 +1,86 @@
 <!--create a table and style it with css-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Styled Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color:white;
+      padding: 20px;
+    }
+
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      background-color: white;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    thead {
+      background-color: green;
+      color: white;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: center;
+    }
+
+    th {
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid white;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: white;
+    }
+
+    tbody tr:hover {
+      background-color: white;
+    
+    }
+
+    tbody tr:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Country</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>John</td>
+        <td>25</td>
+        <td>USA</td>
+      </tr>
+      <tr>
+        <td>Aisha</td>
+        <td>22</td>
+        <td>Nepal</td>
+      </tr>
+      <tr>
+        <td>Ravi</td>
+        <td>28</td>
+        <td>India</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
