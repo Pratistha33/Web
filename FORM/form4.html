@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="validate">
+        Email:<input type="text" name="email">
+        <input type="button" name="btn" value="validate" onclick="validate()">
+
+    </form>
+    <script type="text/javascript">
+        let email=document.validate.email.value;
+        //pratistha.subedi@gmail.com
+        //pratistha@gmail.com
+        //[a-zA-Z0-9]
+        let regemail= /^\w+([\.]?\w+)*@\w+([\.]?w+)*(\.\w{2,3})+$/; 
+        if(!email.match(regemail)){
+            alert("enter valid email");
+        }
+    </script>
+    
+</body>
+</html>

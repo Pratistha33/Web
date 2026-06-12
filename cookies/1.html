@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // creating a cookies
+        document.cookie="address=Biratnagar;" ;
+        document.cookie="id=123; expires=10 April 2026 12:00:00 UTC;";
+        document.cookie = "username=Julie; expires=Thu, 18 Dec 2026 12:00:00 UTC; path=/";
+
+        //reading cookies
+        console.log(document.cookies);
+        let cookie=document.cookie.split(";");
+        console.log(cookie);
+
+        //deleting cookie
+        document.cookie=
+        "username;expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        console.log(document.cookie);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // creating a cookies
+        document.cookie=" role=admin; username= Julie  ; expires=Thu, 18 dec 2026 12:00:00 UTC;path=/;"
+        let cookie=document.cookie.split(";");
+
+        cookie.forEach(function (data){
+            let value= data.split("=");
+            console.log(value [0], ";", value[1]);
+            if (value[0]=="role")
+            {
+                if (value[1]=="admin") {
+                console.log("hello admin");
+            }
+            else{
+                console.log("hello user");
+            }
+        }
+    });
+        
+console.log(cookie)
+</script>
+</body>
+</html>

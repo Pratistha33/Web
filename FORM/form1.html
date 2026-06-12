@@ -1,0 +1,35 @@
+// Create a HTML signup form with fields Name, Email, Password, Age. 
+Validate the form using JavaScript.
+ All of the fields should not be empty.
+ The Email address should be a valid email,
+  the password should be of length at least 6 and should start with alphabet and end with digit.
+   The age should be between 8 and 60. 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup Form</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    form { max-width: 400px; margin: auto; }
+    input { display: block; width: 100%; margin: 10px 0; padding: 8px; }
+    .error { color: red; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<h2>Signup Form</h2>
+<form id="signupForm">
+  <input type="text" id="name" placeholder="Name">
+  <span class="error" id="nameError"></span>
+
+  <input type="text" id="email" placeholder="Email">
+  <span class="error" id="emailError"></span>
+
+  <input type="password" id="password" placeholder="Password">
+  <span class="error" id="passwordError"></span>
+
+  <input type="number" id="age" placeholder="Age">
+  <span class="error" id="ageError"></span>
+
+  <button type="submit">Submit</button>
